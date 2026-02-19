@@ -1,0 +1,156 @@
+<section class="content-header">
+  	<h1>
+	    Home
+	    <small>Website Settings >> Manage Files</small>
+  	</h1>
+</section>
+<section class="content">
+  	<div class="box box-primary">
+	    <div class="box-header with-border">
+            <button type="button" class="btn btn-primary pull-right" onclick="showaddDesignation()"> <i class="fa fa-plus"></i> Add new</button>
+	    </div>
+	    <div class="box-body">
+	    	<div class="row">
+	        	<div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+	        		<table id="data_table" class="table table-bordered table-striped" width="100%">
+			            <thead>
+			              <tr>
+			                <th>Sl#</th>
+			                <th>Name</th>
+			                <th>Path</th>
+							<th>Descrition</th>
+							<th>Action</th>
+			              </tr>
+			            </thead>
+			            <tbody>
+		            	 	<?php if($page_data!=null && sizeof($page_data)>0){ 
+								foreach($page_data as $i=> $dat): ?>
+								<tr>
+									<td><?=$i+1?></td>
+									<td> <?php echo $dat['name'];?> </td>
+									<td> <?php echo base_url();?>images/files/<?php echo $dat['path'];?> </td>
+									<td> <?php echo $dat['description'];?> </td>
+									<td>
+										<button type="button" class="btn btn-danger btn-block" onclick="delete_records('<?php echo $dat['id']?>','<?php echo $dat['path']?>','<?php echo $dat['name']?>')"><i class="fa fa-times"></i>Delete</button>
+									</td>
+								</tr>
+			               	<?php endforeach; }?>
+			            </tbody>
+			        </table>
+			    </div>
+			</div>
+		</div>
+	</div>
+</section>
+<div class="modal modal-default" id="adddesignationid">
+  	<div class="modal-dialog modal-lg">
+    	<div class="modal-content">
+			<?php echo form_open('/admininistration/update_files' , array('class' => 'form-horizontal validatable','id'=>'addupdateunit', 'enctype' => 'multipart/form-data'));?>
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+					<span aria-hidden="true">&times;</span></button>
+					<h4 class="modal-title">Details</h4>
+				</div>
+				<div class="modal-body">
+  				 	<div class="form-group">
+                       <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+						   	<label>Name: </label>
+							<input class="form-control" name="name" id="name" type="text"/>
+						</div>
+					   	<div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+						   	<label>File: </label>
+							<input class="pad" name="path" id="path" type="file"/>
+						</div>
+			        </div>
+					<div class="form-group">
+						<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+							<label>Description: </label>
+							<textarea name="description" id="description" rows="5" class="form-control"></textarea>
+							<span class="text-danger" id="description_err"></span>
+						</div>
+					</div>
+				</div>
+				<div class="modal-footer">
+					<div class="row pull-right">
+						<div class="col-xs-12 col-sm-6 col-md-6 col-lg-6">
+							<input type="hidden" name="action_type" id="action_type">
+							<input type="hidden" name="record_id" id="record_id">
+							<input type="hidden" name="imageid" id="imageid">
+							<button class="btn btn-success" type="submit"> <i class="fa fa-edit"></i> Save</button>
+						</div>
+					</div>
+				</div>
+			</form>
+      	</div>
+  	</div>
+</div>
+
+<div class="modal modal-default" id="deleterecordid">
+  	<div class="modal-dialog modal-lg">
+    	<div class="modal-content">
+			<?php echo form_open('/admininistration/delete_files' , array('class' => 'form-horizontal validatable','id'=>'addupdateunit', 'enctype' => 'multipart/form-data'));?>
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+					<span aria-hidden="true">&times;</span></button>
+					<h4 class="modal-title">Confirmation</h4>
+				</div>
+				<div class="modal-body">
+  				 	<div class="form-group">
+					   	<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+						   	<label>Are you sure you wish to delete record for <span id="person_name"></span> </label>
+						</div>
+			        </div>
+				</div>
+				<div class="modal-footer">
+					<div class="row">
+						<div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+							<input type="hidden" name="record_id" id="delete_record_id">
+							<input type="hidden" name="imageid" id="delete_imageid">
+							<button class="btn btn-success pull-right" type="submit"> <i class="fa fa-check"></i> Yes</button>
+							<button type="button" class="btn btn-warning pull-right" data-dismiss="modal"><i class="fa fa-times"></i> No</button>
+						</div>
+					</div>
+				</div>
+			</form>
+      	</div>
+  	</div>
+</div>
+<script type="text/javascript">
+	$(function () {
+		$('#data_table').DataTable({
+			'paging'      : true,
+			'lengthChange': true,
+			'searching'   : true,
+			'ordering'    : true,
+			'info'        : true,
+			'autoWidth'   : true,
+			'scrollX'   :true
+		});
+	});
+	function showaddDesignation(){
+		$('#name').val('');
+		$('#record_id').val('');
+		$('#action_type').val('add');
+		$('#unitdetails').show();
+		$('#adddesignationid').modal('show');
+	}
+ 	function showedit(data){
+ 		$('#name').val(data.name);
+ 		$('#description').val(data.description);
+ 		$('#imageid').val(data.image);
+ 		$('#record_id').val(data.id);
+		$('#action_type').val('edit');
+		$('#adddesignationid').modal('show');
+ 	}
+	function delete_records(id,image,name){
+		$('#delete_record_id').val(id);
+		$('#person_name').html(name);
+		$('#delete_imageid').val(image);
+		$('#deleterecordid').modal('show');
+	}
+	function showadupdatepage(){
+		window.location='/admininistration/update_faclation';
+	}
+  
+</script>
+  	

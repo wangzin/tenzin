@@ -1,0 +1,24 @@
+CRITICAL - 2023-09-28 06:19:32 --> Class 'App\Models\Masters' not found
+in APPPATH/Controllers/APIController.php on line 30.
+ 1 SYSTEMPATH/CodeIgniter.php(932): App\Controllers\APIController->getmaster('scanning')
+ 2 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\APIController))
+ 3 SYSTEMPATH/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 06:21:01 --> Class 'App\Models\Masters' not found
+in APPPATH/Controllers/APIController.php on line 30.
+ 1 SYSTEMPATH/CodeIgniter.php(932): App\Controllers\APIController->getmaster('scanning')
+ 2 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\APIController))
+ 3 SYSTEMPATH/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 06:21:37 --> Class 'App\Models\Masters' not found
+in APPPATH/Controllers/APIController.php on line 30.
+ 1 SYSTEMPATH/CodeIgniter.php(932): App\Controllers\APIController->getmaster('scanning')
+ 2 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\APIController))
+ 3 SYSTEMPATH/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-28 06:22:05 --> Class 'App\Models\Masters' not found
+in APPPATH/Controllers/APIController.php on line 30.
+ 1 SYSTEMPATH/CodeIgniter.php(932): App\Controllers\APIController->getmaster('scanning')
+ 2 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\APIController))
+ 3 SYSTEMPATH/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

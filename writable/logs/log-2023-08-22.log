@@ -1,0 +1,250 @@
+ERROR - 2023-08-22 00:25:54 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'bhutan_trust_fund' in C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:174
+Stack trace:
+#0 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(174): mysqli->real_connect('localhost', 'root', '', 'bhutan_trust_fu...', 3306, '', 0)
+#1 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\BaseModel.php(656): CodeIgniter\Model->doFirst()
+#6 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Home.php(70): CodeIgniter\BaseModel->first()
+#7 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Home.php(27): App\Controllers\Home->getgeneraldata()
+#8 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(932): App\Controllers\Home->index()
+#9 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#10 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'bhutan_trust_fund' in C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\BaseModel.php(656): CodeIgniter\Model->doFirst()
+#5 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Home.php(70): CodeIgniter\BaseModel->first()
+#6 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Home.php(27): App\Controllers\Home->getgeneraldata()
+#7 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(932): App\Controllers\Home->index()
+#8 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+CRITICAL - 2023-08-22 00:25:54 --> Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'bhutan_trust_fund'
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `abouts`
+ LIMIT 1', [], false)
+ 3 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Controllers\Home.php(70): CodeIgniter\BaseModel->first()
+ 6 APPPATH\Controllers\Home.php(27): App\Controllers\Home->getgeneraldata()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\public\\index.php')
+CRITICAL - 2023-08-22 01:23:50 --> Class 'App\Controllers\ProjectProgram' not found
+in APPPATH\Controllers\Adminstration.php on line 840.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Adminstration->manage_project_program()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Adminstration))
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\public\\index.php')
+CRITICAL - 2023-08-22 01:35:41 --> Class 'App\Controllers\ProjectProgram' not found
+in APPPATH\Controllers\Adminstration.php on line 840.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Adminstration->manage_project_program()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Adminstration))
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\public\\index.php')
+ERROR - 2023-08-22 02:20:09 --> mysqli_sql_exception: Unknown column 'dzongkhag_master.idzongkhagd' in 'field list' in C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `project...', 0)
+#1 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `project...')
+#2 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `project...')
+#3 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `project...', Array, false)
+#4 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Adminstration.php(845): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(932): App\Controllers\Adminstration->manage_project_program()
+#8 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Adminstration))
+#9 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+CRITICAL - 2023-08-22 02:20:09 --> Unknown column 'dzongkhag_master.idzongkhagd' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `projectprograms`.*, `dzongkhag_master`.`idzongkhagd`
+FROM `projectprograms`
+LEFT JOIN `dzongkhag_master` ON `dzongkhag_master`.`id` = `projectprograms`.`dzo_id`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `projectprograms`.*, `dzongkhag_master`.`idzongkhagd`
+FROM `projectprograms`
+LEFT JOIN `dzongkhag_master` ON `dzongkhag_master`.`id` = `projectprograms`.`dzo_id`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `projectprograms`.*, `dzongkhag_master`.`idzongkhagd`
+FROM `projectprograms`
+LEFT JOIN `dzongkhag_master` ON `dzongkhag_master`.`id` = `projectprograms`.`dzo_id`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `projectprograms`.*, `dzongkhag_master`.`idzongkhagd`
+FROM `projectprograms`
+LEFT JOIN `dzongkhag_master` ON `dzongkhag_master`.`id` = `projectprograms`.`dzo_id`', [], false)
+ 5 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Adminstration.php(845): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Adminstration->manage_project_program()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Adminstration))
+10 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\public\\index.php')
+CRITICAL - 2023-08-22 05:58:16 --> There is no data to update.
+in SYSTEMPATH\BaseModel.php on line 924.
+ 1 SYSTEMPATH\BaseModel.php(924): CodeIgniter\Database\Exceptions\DataException::forEmptyDataset('update')
+ 2 SYSTEMPATH\Model.php(756): CodeIgniter\BaseModel->update([...], [])
+ 3 APPPATH\Controllers\Adminstration.php(384): CodeIgniter\Model->update(1, [...])
+ 4 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Adminstration->update_grantsummary()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Adminstration))
+ 6 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\public\\index.php')
+CRITICAL - 2023-08-22 06:18:39 --> Class 'App\Controllers\GrantSummary' not found
+in APPPATH\Controllers\Home.php on line 342.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Home->program_details()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\public\\index.php')
+CRITICAL - 2023-08-22 08:32:21 --> syntax error, unexpected ',', expecting ')'
+in APPPATH\Controllers\Home.php on line 349.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\app\\Controllers\\Home.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 4 [internal function]: spl_autoload_call('App\\Controllers\\Home')
+ 5 SYSTEMPATH\CodeIgniter.php(890): class_exists('\\App\\Controllers\\Home', true)
+ 6 SYSTEMPATH\CodeIgniter.php(484): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\public\\index.php')
+CRITICAL - 2023-08-22 08:48:24 --> Cannot use object of type stdClass as array
+in APPPATH\Views\public\pages\grant_details.php on line 41.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\View\View.php(452): CodeIgniter\View\View->render('public/pages/grant_details.php', null, true)
+ 4 APPPATH\Views\public\index.php(13): CodeIgniter\View\View->include('public/pages/grant_details.php')
+ 5 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\app\\Views\\public\\index.php')
+ 6 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 7 SYSTEMPATH\Common.php(1180): CodeIgniter\View\View->render('public/index', [], true)
+ 8 APPPATH\Controllers\Home.php(357): view('public/index', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Home->program_details()
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+11 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\public\\index.php')
+CRITICAL - 2023-08-22 10:34:51 --> Cannot use object of type stdClass as array
+in APPPATH\Views\public\pages\dzongkhag_page_details.php on line 37.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\View\View.php(452): CodeIgniter\View\View->render('public/pages/dzongkhag_page_details.php', null, true)
+ 4 APPPATH\Views\public\index.php(13): CodeIgniter\View\View->include('public/pages/dzongkhag_page_details.php')
+ 5 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\app\\Views\\public\\index.php')
+ 6 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 7 SYSTEMPATH\Common.php(1180): CodeIgniter\View\View->render('public/index', [], true)
+ 8 APPPATH\Controllers\Home.php(332): view('public/index', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Home->dzongkhag_details_by_id('11')
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+11 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\public\\index.php')
+CRITICAL - 2023-08-22 10:35:28 --> Call to undefined method CodeIgniter\Database\MySQLi\Builder::findAll()
+in APPPATH\Controllers\Home.php on line 327.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Home->dzongkhag_details_by_id('11')
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\public\\index.php')
+CRITICAL - 2023-08-22 10:49:09 --> Call to a member function table() on null
+in APPPATH\Controllers\Home.php on line 336.
+ 1 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Home->all_projects()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\public\\index.php')
+CRITICAL - 2023-08-22 10:50:20 --> Call to undefined method App\Models\Dzongkhag::finsAll
+in SYSTEMPATH\Model.php on line 838.
+ 1 APPPATH\Controllers\Home.php(343): CodeIgniter\Model->__call('finsAll', [])
+ 2 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Home->all_projects()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\public\\index.php')
+CRITICAL - 2023-08-22 14:26:51 --> Invalid file: "admin/pages/administration/manage_endowment.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/pages/administration/manage_endowment.php')
+ 2 SYSTEMPATH\View\View.php(452): CodeIgniter\View\View->render('admin/pages/administration/manage_endowment', null, true)
+ 3 APPPATH\Views\admin\dashboard.php(29): CodeIgniter\View\View->include('admin/pages/administration/manage_endowment')
+ 4 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\app\\Views\\admin\\dashboard.php')
+ 5 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1180): CodeIgniter\View\View->render('admin/dashboard', [], true)
+ 7 APPPATH\Controllers\Adminstration.php(377): view('admin/dashboard', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Adminstration->manage_endowment()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Adminstration))
+10 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\public\\index.php')
+CRITICAL - 2023-08-22 14:27:27 --> Invalid file: "admin/pages/administration/manage_endowment.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/pages/administration/manage_endowment.php')
+ 2 SYSTEMPATH\View\View.php(452): CodeIgniter\View\View->render('admin/pages/administration/manage_endowment', null, true)
+ 3 APPPATH\Views\admin\dashboard.php(29): CodeIgniter\View\View->include('admin/pages/administration/manage_endowment')
+ 4 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\app\\Views\\admin\\dashboard.php')
+ 5 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1180): CodeIgniter\View\View->render('admin/dashboard', [], true)
+ 7 APPPATH\Controllers\Adminstration.php(377): view('admin/dashboard', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Adminstration->manage_endowment()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Adminstration))
+10 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\public\\index.php')
+ERROR - 2023-08-22 14:47:25 --> mysqli_sql_exception: Column 'year' cannot be null in C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `en...', 0)
+#1 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `en...')
+#2 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `en...')
+#3 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `en...', Array, false)
+#4 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Model.php(330): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\BaseModel.php(782): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Model.php(730): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Adminstration.php(388): CodeIgniter\Model->insert(Array)
+#8 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(932): App\Controllers\Adminstration->update_endowment()
+#9 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Adminstration))
+#10 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+CRITICAL - 2023-08-22 14:47:25 --> Column 'year' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `endowments` (`year`, `usd`) VALUES (NULL, \'1234\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `endowments` (`year`, `usd`) VALUES (NULL, \'1234\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `endowments` (`year`, `usd`) VALUES (NULL, \'1234\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `endowments` (`year`, `usd`) VALUES (:year:, :usd:)', [...], false)
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(782): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(730): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\Adminstration.php(388): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Adminstration->update_endowment()
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Adminstration))
+11 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\public\\index.php')
+CRITICAL - 2023-08-22 18:25:32 --> Class 'Locale' not found
+in SYSTEMPATH\CodeIgniter.php on line 194.
+ 1 FCPATH\index.php(55): CodeIgniter\CodeIgniter->initialize()
+CRITICAL - 2023-08-22 18:26:21 --> Class 'Locale' not found
+in SYSTEMPATH\CodeIgniter.php on line 194.
+ 1 FCPATH\index.php(55): CodeIgniter\CodeIgniter->initialize()
+CRITICAL - 2023-08-22 18:26:24 --> Class 'Locale' not found
+in SYSTEMPATH\CodeIgniter.php on line 194.
+ 1 FCPATH\index.php(55): CodeIgniter\CodeIgniter->initialize()
+CRITICAL - 2023-08-22 18:31:57 --> Class 'Locale' not found
+in SYSTEMPATH\CodeIgniter.php on line 194.
+ 1 FCPATH\index.php(55): CodeIgniter\CodeIgniter->initialize()

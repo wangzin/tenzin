@@ -1,0 +1,722 @@
+ERROR - 2023-09-30 00:02:05 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(428): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:02:05 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:02:05 --> 
+ERROR - 2023-09-30 00:02:46 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(428): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:02:46 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:02:46 --> 
+ERROR - 2023-09-30 00:03:41 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(428): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:03:41 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:03:41 --> 
+ERROR - 2023-09-30 00:04:39 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to ssl://smtp.googlemail.com:587 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('ssl://smtp.goog...', 587, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(428): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:04:39 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:04:39 --> 
+ERROR - 2023-09-30 00:06:30 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to ssl://smtp.googlemail.com:587 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('ssl://smtp.goog...', 587, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(428): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:06:30 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:06:30 --> 
+ERROR - 2023-09-30 00:06:31 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to ssl://smtp.googlemail.com:587 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('ssl://smtp.goog...', 587, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(429): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:06:31 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:06:31 --> Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:09:00 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to ssl://smtp.googlemail.com:587 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('ssl://smtp.goog...', 587, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(428): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:09:00 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:09:00 --> 
+ERROR - 2023-09-30 00:09:01 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to ssl://smtp.googlemail.com:587 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('ssl://smtp.goog...', 587, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(429): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:09:01 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:09:01 --> Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:15:11 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(428): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:15:11 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:15:11 --> 
+ERROR - 2023-09-30 00:15:12 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(429): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:15:12 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:15:12 --> Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:15:25 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(428): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:15:25 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:15:25 --> 
+ERROR - 2023-09-30 00:15:26 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(429): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:15:26 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:15:26 --> Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:15:59 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(428): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:15:59 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:15:59 --> 
+ERROR - 2023-09-30 00:16:00 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(429): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:16:00 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:16:00 --> Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:16:59 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(428): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:16:59 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:16:59 --> 
+ERROR - 2023-09-30 00:17:00 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(429): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:17:00 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:17:00 --> Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:17:58 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(428): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:17:58 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:17:58 --> 
+ERROR - 2023-09-30 00:17:59 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(429): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:17:59 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:17:59 --> Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:18:53 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(428): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:18:53 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:18:53 --> 
+ERROR - 2023-09-30 00:18:54 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(429): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:18:54 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:18:54 --> Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:23:05 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): SSL operation failed with code 1. OpenSSL Error messages:
+error:140770FC:SSL routines:SSL23_GET_SERVER_HELLO:unknown protocol in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): SS...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('ssl://mail.tshe...', 587, 0, NULL, 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(428): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:23:05 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:23:05 --> 
+ERROR - 2023-09-30 00:23:05 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): SSL operation failed with code 1. OpenSSL Error messages:
+error:140770FC:SSL routines:SSL23_GET_SERVER_HELLO:unknown protocol in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): SS...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('ssl://mail.tshe...', 587, 0, NULL, 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(429): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:23:05 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:23:05 --> Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:23:57 --> Email: Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:23:57 --> 
+ERROR - 2023-09-30 00:23:57 --> Email: Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:23:57 --> Unable to send email using PHP mail(). Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:24:36 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(428): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:24:36 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:24:36 --> 
+ERROR - 2023-09-30 00:24:37 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(429): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:24:37 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:24:37 --> Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+INFO - 2023-09-30 00:25:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2023-09-30 00:25:26 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(428): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:25:26 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:25:26 --> 
+ERROR - 2023-09-30 00:25:27 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(429): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:25:27 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:25:27 --> Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+INFO - 2023-09-30 00:26:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2023-09-30 00:26:03 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(428): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:26:03 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:26:03 --> 
+INFO - 2023-09-30 00:26:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2023-09-30 00:26:49 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(428): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:26:49 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:26:49 --> 
+INFO - 2023-09-30 00:27:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2023-09-30 00:27:52 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(428): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:27:52 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:27:52 --> 
+INFO - 2023-09-30 00:28:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2023-09-30 00:28:42 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(428): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:28:42 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:28:42 --> 
+INFO - 2023-09-30 00:30:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2023-09-30 00:30:18 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): ph...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://ssl://smt...', 465, 0, 'php_network_get...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(428): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:30:18 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:30:18 --> 
+INFO - 2023-09-30 00:31:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2023-09-30 00:31:02 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): ph...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://ssl://smt...', 465, 0, 'php_network_get...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(428): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:31:02 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:31:02 --> 
+INFO - 2023-09-30 00:31:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2023-09-30 00:31:26 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): ph...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://ssl://smt...', 465, 0, 'php_network_get...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(428): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:31:26 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:31:26 --> 
+INFO - 2023-09-30 00:33:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2023-09-30 00:33:00 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): ph...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://ssl://smt...', 465, 0, 'php_network_get...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(428): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:33:00 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:33:00 --> 
+INFO - 2023-09-30 00:33:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2023-09-30 00:33:22 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): ph...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://ssl://smt...', 465, 0, 'php_network_get...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(428): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:33:22 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:33:22 --> 
+INFO - 2023-09-30 00:35:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 00:35:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2023-09-30 00:35:52 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): php_network_getaddresses: getaddrinfo failed: Name or service not known in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): ph...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://ssl://smt...', 465, 0, 'php_network_get...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(430): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:35:52 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:35:52 --> 
+INFO - 2023-09-30 00:38:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2023-09-30 00:38:29 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(430): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:38:29 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:38:29 --> 
+INFO - 2023-09-30 00:40:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2023-09-30 00:40:04 --> Call to undefined method CodeIgniter\Email\Email::fromEmail()
+in APPPATH/Controllers/CommonAdminstration.php on line 426.
+ 1 SYSTEMPATH/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+ 2 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+ 3 SYSTEMPATH/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2023-09-30 00:40:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2023-09-30 00:40:37 --> Call to undefined method CodeIgniter\Email\Email::setFromEmail()
+in APPPATH/Controllers/CommonAdminstration.php on line 426.
+ 1 SYSTEMPATH/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+ 2 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+ 3 SYSTEMPATH/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2023-09-30 00:40:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2023-09-30 00:40:49 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(430): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:40:49 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:40:49 --> 
+INFO - 2023-09-30 00:41:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2023-09-30 00:41:28 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): unable to connect to tls://smtp.googlemail.com:465 (Network is unreachable) in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php:1868
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): un...', '/home/tshewangt...', 1868, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1868): fsockopen('tls://smtp.goog...', 465, 101, 'Network is unre...', 60)
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/CommonAdminstration.php(429): CodeIgniter\Email\Email->send()
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\CommonAdminstration->response_message()
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CommonAdminstration))
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 00:41:28 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2023-09-30 00:41:28 --> 
+INFO - 2023-09-30 00:41:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 00:42:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 00:43:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 00:44:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 00:44:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 00:44:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 00:44:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 00:44:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 00:44:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 00:44:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 00:44:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 00:44:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 00:44:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 00:45:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 00:45:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 00:45:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 00:45:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 00:45:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 00:48:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2023-09-30 00:56:57 --> Uncaught ErrorException: Array to string conversion in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/APIController.php:26
+Stack trace:
+#0 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/APIController.php(26): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Array to string...', '/home/tshewangt...', 26, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\APIController->createdata()
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\APIController))
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/index.php(67): CodeIgniter\Code
+in APPPATH/Controllers/APIController.php on line 26.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2023-09-30 01:02:00 --> Uncaught ErrorException: Array to string conversion in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/APIController.php:26
+Stack trace:
+#0 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/APIController.php(26): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Array to string...', '/home/tshewangt...', 26, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\APIController->createdata()
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\APIController))
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/index.php(67): CodeIgniter\Code
+in APPPATH/Controllers/APIController.php on line 26.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2023-09-30 01:03:24 --> Uncaught ErrorException: Array to string conversion in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/APIController.php:26
+Stack trace:
+#0 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Controllers/APIController.php(26): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Array to string...', '/home/tshewangt...', 26, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\APIController->createdata()
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\APIController))
+#3 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/index.php(67): CodeIgniter\Code
+in APPPATH/Controllers/APIController.php on line 26.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+INFO - 2023-09-30 02:53:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 03:00:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 03:07:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 04:13:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 04:13:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 04:14:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 04:14:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 04:14:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 04:15:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 04:15:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 04:15:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 04:15:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 04:18:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 04:19:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 04:19:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 04:32:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 04:32:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 04:32:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 04:40:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 04:55:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 05:00:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 06:14:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 06:28:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 06:38:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 06:38:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 06:39:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 07:18:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 07:18:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 07:18:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 08:03:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 09:00:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 09:57:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 11:17:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 11:38:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 11:54:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 13:32:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 13:51:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 14:14:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 14:53:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 16:02:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 16:55:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 16:55:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 16:55:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 18:15:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 18:15:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 18:15:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 18:16:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 18:28:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 21:06:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 22:09:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 23:01:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 23:01:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 23:01:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 23:33:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 23:33:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2023-09-30 23:33:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

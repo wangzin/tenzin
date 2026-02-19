@@ -1,0 +1,45 @@
+ERROR - 2025-04-28 00:13:08 --> Error connecting to the database: mysqli_sql_exception: Too many connections in /home/digitalbridge/domains/tshewangtenzin.digitalbridgetechnology.com/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:174
+Stack trace:
+#0 /home/digitalbridge/domains/tshewangtenzin.digitalbridgetechnology.com/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(174): mysqli->real_connect('localhost', 'tshewangtenzin_...', 'tshewangtenzin_...', 'tshewangtenzin_...', 3306, '', 0)
+#1 /home/digitalbridge/domains/tshewangtenzin.digitalbridgetechnology.com/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /home/digitalbridge/domains/tshewangtenzin.digitalbridgetechnology.com/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/digitalbridge/domains/tshewangtenzin.digitalbridgetechnology.com/public_html/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /home/digitalbridge/domains/tshewangtenzin.digitalbridgetechnology.com/public_html/vendor/codeigniter4/framework/system/Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/digitalbridge/domains/tshewangtenzin.digitalbridgetechnology.com/public_html/vendor/codeigniter4/framework/system/BaseModel.php(656): CodeIgniter\Model->doFirst()
+#6 /home/digitalbridge/domains/tshewangtenzin.digitalbridgetechnology.com/public_html/app/Controllers/Home.php(30): CodeIgniter\BaseModel->first()
+#7 /home/digitalbridge/domains/tshewangtenzin.digitalbridgetechnology.com/public_html/app/Controllers/Home.php(18): App\Controllers\Home->getgeneraldata()
+#8 /home/digitalbridge/domains/tshewangtenzin.digitalbridgetechnology.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\Home->index()
+#9 /home/digitalbridge/domains/tshewangtenzin.digitalbridgetechnology.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#10 /home/digitalbridge/domains/tshewangtenzin.digitalbridgetechnology.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /home/digitalbridge/domains/tshewangtenzin.digitalbridgetechnology.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Too many connections in /home/digitalbridge/domains/tshewangtenzin.digitalbridgetechnology.com/public_html/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:218
+Stack trace:
+#0 /home/digitalbridge/domains/tshewangtenzin.digitalbridgetechnology.com/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /home/digitalbridge/domains/tshewangtenzin.digitalbridgetechnology.com/public_html/vendor/codeigniter4/framework/system/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/digitalbridge/domains/tshewangtenzin.digitalbridgetechnology.com/public_html/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 /home/digitalbridge/domains/tshewangtenzin.digitalbridgetechnology.com/public_html/vendor/codeigniter4/framework/system/Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#4 /home/digitalbridge/domains/tshewangtenzin.digitalbridgetechnology.com/public_html/vendor/codeigniter4/framework/system/BaseModel.php(656): CodeIgniter\Model->doFirst()
+#5 /home/digitalbridge/domains/tshewangtenzin.digitalbridgetechnology.com/public_html/app/Controllers/Home.php(30): CodeIgniter\BaseModel->first()
+#6 /home/digitalbridge/domains/tshewangtenzin.digitalbridgetechnology.com/public_html/app/Controllers/Home.php(18): App\Controllers\Home->getgeneraldata()
+#7 /home/digitalbridge/domains/tshewangtenzin.digitalbridgetechnology.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(932): App\Controllers\Home->index()
+#8 /home/digitalbridge/domains/tshewangtenzin.digitalbridgetechnology.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 /home/digitalbridge/domains/tshewangtenzin.digitalbridgetechnology.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 /home/digitalbridge/domains/tshewangtenzin.digitalbridgetechnology.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2025-04-28 00:13:08 --> Unable to connect to the database.
+Main connection [MySQLi]: Too many connections
+in SYSTEMPATH/Database/BaseConnection.php on line 427.
+ 1 SYSTEMPATH/Database/BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `abouts`
+ LIMIT 1', [], false)
+ 3 SYSTEMPATH/Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 5 APPPATH/Controllers/Home.php(30): CodeIgniter\BaseModel->first()
+ 6 APPPATH/Controllers/Home.php(18): App\Controllers\Home->getgeneraldata()
+ 7 SYSTEMPATH/CodeIgniter.php(932): App\Controllers\Home->index()
+ 8 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

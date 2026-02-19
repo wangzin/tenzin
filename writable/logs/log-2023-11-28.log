@@ -1,0 +1,53 @@
+CRITICAL - 2023-11-28 02:48:25 --> include(/home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/composer/../laminas/laminas-escaper/src/Escaper.php): failed to open stream: No such file or directory
+in FCPATH/vendor/composer/ClassLoader.php on line 571.
+ 1 FCPATH/vendor/composer/ClassLoader.php(571): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(/home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/composer/../laminas/laminas-escaper/src/Escaper.php): failed to open stream: No such file or directory', '/home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/composer/ClassLoader.php', 571, [...])
+ 2 FCPATH/vendor/composer/ClassLoader.php(571): include()
+ 3 FCPATH/vendor/composer/ClassLoader.php(428): Composer\Autoload\includeFile('/home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/composer/../laminas/laminas-escaper/src/Escaper.php')
+ 4 [internal function]: Composer\Autoload\ClassLoader->loadClass('Laminas\\Escaper\\Escaper')
+ 5 SYSTEMPATH/Common.php(450): spl_autoload_call('Laminas\\Escaper\\Escaper')
+ 6 SYSTEMPATH/Router/RouteCollection.php(348): esc('App\\Controllers')
+ 7 APPPATH/Config/Routes.php(13): CodeIgniter\Router\RouteCollection->setDefaultNamespace('App\\Controllers')
+ 8 SYSTEMPATH/Router/RouteCollection.php(267): require('/home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Config/Routes.php')
+ 9 SYSTEMPATH/CodeIgniter.php(800): CodeIgniter\Router\RouteCollection->loadRoutes()
+10 SYSTEMPATH/CodeIgniter.php(447): CodeIgniter\CodeIgniter->tryToRouteIt(null)
+11 SYSTEMPATH/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-11-28 02:48:25 --> Uncaught ErrorException: include(/home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/composer/../laminas/laminas-escaper/src/Escaper.php): failed to open stream: No such file or directory in /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/composer/ClassLoader.php:571
+Stack trace:
+#0 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/composer/ClassLoader.php(571): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(/home/t...', '/home/tshewangt...', 571, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/composer/ClassLoader.php(571): include()
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/composer/ClassLoader.php(428): Composer\Autoload\includeFile('/home/tshewangt...')
+#3 [internal function]: Composer\Autoload\ClassLoader->loadClass('Laminas\\Escaper...')
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Common.php(450): spl_autoload_call('Laminas\\Escaper..
+【Previous Exception】
+ErrorException
+include(/home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/composer/../laminas/laminas-escaper/src/Escaper.php): failed to open stream: No such file or directory
+#0 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/composer/ClassLoader.php(571): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(/home/t...', '/home/tshewangt...', 571, Array)
+#1 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/composer/ClassLoader.php(571): include()
+#2 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/composer/ClassLoader.php(428): Composer\Autoload\includeFile('/home/tshewangt...')
+#3 [internal function]: Composer\Autoload\ClassLoader->loadClass('Laminas\\Escaper...')
+#4 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Common.php(450): spl_autoload_call('Laminas\\Escaper...')
+#5 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Router/RouteCollection.php(348): esc('App\\Controllers')
+#6 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Config/Routes.php(13): CodeIgniter\Router\RouteCollection->setDefaultNamespace('App\\Controllers')
+#7 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/Router/RouteCollection.php(267): require('/home/tshewangt...')
+#8 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(800): CodeIgniter\Router\RouteCollection->loadRoutes()
+#9 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(447): CodeIgniter\CodeIgniter->tryToRouteIt(NULL)
+#10 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/codeigniter4/framework/system/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /home/tshewangtenzin/domains/tshewangtenzin.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#12 {main}
+in FCPATH/vendor/composer/ClassLoader.php on line 571.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2023-11-28 02:48:25 --> include(/home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/composer/../laminas/laminas-escaper/src/Escaper.php): failed to open stream: No such file or directory
+in FCPATH/vendor/composer/ClassLoader.php on line 571.
+ 1 FCPATH/vendor/composer/ClassLoader.php(571): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(/home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/composer/../laminas/laminas-escaper/src/Escaper.php): failed to open stream: No such file or directory', '/home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/composer/ClassLoader.php', 571, [...])
+ 2 FCPATH/vendor/composer/ClassLoader.php(571): include()
+ 3 FCPATH/vendor/composer/ClassLoader.php(428): Composer\Autoload\includeFile('/home/tshewangtenzin/domains/tshewangtenzin.com/public_html/vendor/composer/../laminas/laminas-escaper/src/Escaper.php')
+ 4 [internal function]: Composer\Autoload\ClassLoader->loadClass('Laminas\\Escaper\\Escaper')
+ 5 SYSTEMPATH/Common.php(450): spl_autoload_call('Laminas\\Escaper\\Escaper')
+ 6 SYSTEMPATH/Router/RouteCollection.php(348): esc('App\\Controllers')
+ 7 APPPATH/Config/Routes.php(13): CodeIgniter\Router\RouteCollection->setDefaultNamespace('App\\Controllers')
+ 8 SYSTEMPATH/Router/RouteCollection.php(267): require('/home/tshewangtenzin/domains/tshewangtenzin.com/public_html/app/Config/Routes.php')
+ 9 SYSTEMPATH/CodeIgniter.php(800): CodeIgniter\Router\RouteCollection->loadRoutes()
+10 SYSTEMPATH/CodeIgniter.php(447): CodeIgniter\CodeIgniter->tryToRouteIt(null)
+11 SYSTEMPATH/CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

@@ -1,0 +1,346 @@
+ERROR - 2023-08-24 06:00:34 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it.
+ in C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:174
+Stack trace:
+#0 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(174): mysqli->real_connect('localhost', 'root', '', 'bhutan_trust_fu...', 3306, '', 0)
+#1 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\BaseModel.php(656): CodeIgniter\Model->doFirst()
+#6 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Home.php(71): CodeIgniter\BaseModel->first()
+#7 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Home.php(28): App\Controllers\Home->getgeneraldata()
+#8 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(932): App\Controllers\Home->index()
+#9 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#10 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it.
+ in C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\BaseModel.php(656): CodeIgniter\Model->doFirst()
+#5 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Home.php(71): CodeIgniter\BaseModel->first()
+#6 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Home.php(28): App\Controllers\Home->getgeneraldata()
+#7 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(932): App\Controllers\Home->index()
+#8 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+CRITICAL - 2023-08-24 06:00:34 --> Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it.
+
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `abouts`
+ LIMIT 1', [], false)
+ 3 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Controllers\Home.php(71): CodeIgniter\BaseModel->first()
+ 6 APPPATH\Controllers\Home.php(28): App\Controllers\Home->getgeneraldata()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\public\\index.php')
+ERROR - 2023-08-24 06:00:39 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it.
+ in C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:174
+Stack trace:
+#0 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(174): mysqli->real_connect('localhost', 'root', '', 'bhutan_trust_fu...', 3306, '', 0)
+#1 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\BaseModel.php(656): CodeIgniter\Model->doFirst()
+#6 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Home.php(71): CodeIgniter\BaseModel->first()
+#7 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Home.php(28): App\Controllers\Home->getgeneraldata()
+#8 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(932): App\Controllers\Home->index()
+#9 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#10 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it.
+ in C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\BaseModel.php(656): CodeIgniter\Model->doFirst()
+#5 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Home.php(71): CodeIgniter\BaseModel->first()
+#6 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Home.php(28): App\Controllers\Home->getgeneraldata()
+#7 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(932): App\Controllers\Home->index()
+#8 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+CRITICAL - 2023-08-24 06:00:39 --> Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it.
+
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `abouts`
+ LIMIT 1', [], false)
+ 3 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Controllers\Home.php(71): CodeIgniter\BaseModel->first()
+ 6 APPPATH\Controllers\Home.php(28): App\Controllers\Home->getgeneraldata()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\public\\index.php')
+ERROR - 2023-08-24 06:01:24 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it.
+ in C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:174
+Stack trace:
+#0 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(174): mysqli->real_connect('localhost', 'root', '', 'bhutan_trust_fu...', 3306, '', 0)
+#1 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\BaseModel.php(656): CodeIgniter\Model->doFirst()
+#6 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Home.php(71): CodeIgniter\BaseModel->first()
+#7 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Home.php(28): App\Controllers\Home->getgeneraldata()
+#8 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(932): App\Controllers\Home->index()
+#9 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#10 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it.
+ in C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\BaseModel.php(656): CodeIgniter\Model->doFirst()
+#5 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Home.php(71): CodeIgniter\BaseModel->first()
+#6 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Home.php(28): App\Controllers\Home->getgeneraldata()
+#7 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(932): App\Controllers\Home->index()
+#8 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+CRITICAL - 2023-08-24 06:01:24 --> Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it.
+
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `abouts`
+ LIMIT 1', [], false)
+ 3 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Controllers\Home.php(71): CodeIgniter\BaseModel->first()
+ 6 APPPATH\Controllers\Home.php(28): App\Controllers\Home->getgeneraldata()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\public\\index.php')
+ERROR - 2023-08-24 06:01:40 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it.
+ in C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:174
+Stack trace:
+#0 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(174): mysqli->real_connect('localhost', 'root', '', 'bhutan_trust_fu...', 3306, '', 0)
+#1 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\BaseModel.php(656): CodeIgniter\Model->doFirst()
+#6 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Home.php(71): CodeIgniter\BaseModel->first()
+#7 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Home.php(28): App\Controllers\Home->getgeneraldata()
+#8 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(932): App\Controllers\Home->index()
+#9 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#10 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it.
+ in C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\BaseModel.php(656): CodeIgniter\Model->doFirst()
+#5 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Home.php(71): CodeIgniter\BaseModel->first()
+#6 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Home.php(28): App\Controllers\Home->getgeneraldata()
+#7 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(932): App\Controllers\Home->index()
+#8 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+CRITICAL - 2023-08-24 06:01:40 --> Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it.
+
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `abouts`
+ LIMIT 1', [], false)
+ 3 SYSTEMPATH\Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Controllers\Home.php(71): CodeIgniter\BaseModel->first()
+ 6 APPPATH\Controllers\Home.php(28): App\Controllers\Home->getgeneraldata()
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\public\\index.php')
+CRITICAL - 2023-08-24 07:34:02 --> move_uploaded_file() expects parameter 1 to be string, array given
+in APPPATH\Controllers\Adminstration.php on line 132.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'move_uploaded_file() expects parameter 1 to be string, array given', 'C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\app\\Controllers\\Adminstration.php', 132, [...])
+ 2 APPPATH\Controllers\Adminstration.php(132): move_uploaded_file([...], 'images/reports/1692862442Array')
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Adminstration->update_reportmenu()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Adminstration))
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\public\\index.php')
+CRITICAL - 2023-08-24 07:41:14 --> move_uploaded_file() expects parameter 1 to be string, array given
+in APPPATH\Controllers\Adminstration.php on line 133.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'move_uploaded_file() expects parameter 1 to be string, array given', 'C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\app\\Controllers\\Adminstration.php', 133, [...])
+ 2 APPPATH\Controllers\Adminstration.php(133): move_uploaded_file([...], 'images/reports/1692862874BTFEC_PROGRAM_WBSITE.pptx')
+ 3 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Adminstration->update_reportmenu()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Adminstration))
+ 5 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\public\\index.php')
+ERROR - 2023-08-24 07:42:03 --> mysqli_sql_exception: Operand should contain 1 column(s) in C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `re...', 0)
+#1 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `re...')
+#2 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `re...')
+#3 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `re...', Array, false)
+#4 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Model.php(330): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\BaseModel.php(782): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Model.php(730): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Adminstration.php(144): CodeIgniter\Model->insert(Array)
+#8 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(932): App\Controllers\Adminstration->update_reportmenu()
+#9 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Adminstration))
+#10 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+CRITICAL - 2023-08-24 07:42:03 --> Operand should contain 1 column(s)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `reportsubmenus` (`report_id`, `report`, `name`, `created_at`) VALUES ((\'Report title\',NULL,\'2023-08-24 07:42:03am\'), \'1692862923BTFEC_PROGRAM_WBSITE.pptx\', \'test\', \'2023-08-24 07:42:03am\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `reportsubmenus` (`report_id`, `report`, `name`, `created_at`) VALUES ((\'Report title\',NULL,\'2023-08-24 07:42:03am\'), \'1692862923BTFEC_PROGRAM_WBSITE.pptx\', \'test\', \'2023-08-24 07:42:03am\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `reportsubmenus` (`report_id`, `report`, `name`, `created_at`) VALUES ((\'Report title\',NULL,\'2023-08-24 07:42:03am\'), \'1692862923BTFEC_PROGRAM_WBSITE.pptx\', \'test\', \'2023-08-24 07:42:03am\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `reportsubmenus` (`report_id`, `report`, `name`, `created_at`) VALUES (:report_id:, :report:, :name:, :created_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(782): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(730): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\Adminstration.php(144): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Adminstration->update_reportmenu()
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Adminstration))
+11 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\public\\index.php')
+ERROR - 2023-08-24 07:43:50 --> mysqli_sql_exception: Operand should contain 1 column(s) in C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `re...', 0)
+#1 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `re...')
+#2 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `re...')
+#3 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `re...', Array, false)
+#4 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Model.php(330): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\BaseModel.php(782): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Model.php(730): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Adminstration.php(144): CodeIgniter\Model->insert(Array)
+#8 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(932): App\Controllers\Adminstration->update_reportmenu()
+#9 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Adminstration))
+#10 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+CRITICAL - 2023-08-24 07:43:50 --> Operand should contain 1 column(s)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `reportsubmenus` (`report_id`, `report`, `name`, `created_at`) VALUES ((\'Report title\',NULL,\'2023-08-24 07:43:50am\'), \'1692863030BTFEC_PROGRAM_WBSITE.pptx\', \'test\', \'2023-08-24 07:43:50am\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `reportsubmenus` (`report_id`, `report`, `name`, `created_at`) VALUES ((\'Report title\',NULL,\'2023-08-24 07:43:50am\'), \'1692863030BTFEC_PROGRAM_WBSITE.pptx\', \'test\', \'2023-08-24 07:43:50am\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `reportsubmenus` (`report_id`, `report`, `name`, `created_at`) VALUES ((\'Report title\',NULL,\'2023-08-24 07:43:50am\'), \'1692863030BTFEC_PROGRAM_WBSITE.pptx\', \'test\', \'2023-08-24 07:43:50am\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `reportsubmenus` (`report_id`, `report`, `name`, `created_at`) VALUES (:report_id:, :report:, :name:, :created_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(782): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(730): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\Adminstration.php(144): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Adminstration->update_reportmenu()
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Adminstration))
+11 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\public\\index.php')
+ERROR - 2023-08-24 07:46:28 --> mysqli_sql_exception: Operand should contain 1 column(s) in C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `re...', 0)
+#1 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `re...')
+#2 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `re...')
+#3 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `re...', Array, false)
+#4 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Model.php(330): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\BaseModel.php(782): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Model.php(730): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Adminstration.php(142): CodeIgniter\Model->insert(Array)
+#8 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(932): App\Controllers\Adminstration->update_reportmenu()
+#9 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Adminstration))
+#10 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+CRITICAL - 2023-08-24 07:46:28 --> Operand should contain 1 column(s)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `reportsubmenus` (`report_id`, `report`, `name`, `created_at`) VALUES ((\'Report title\',NULL,\'2023-08-24 07:46:28am\'), \'1692863188BTFEC_PROGRAM_WBSITE.pptx\', \'test\', \'2023-08-24 07:46:28am\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `reportsubmenus` (`report_id`, `report`, `name`, `created_at`) VALUES ((\'Report title\',NULL,\'2023-08-24 07:46:28am\'), \'1692863188BTFEC_PROGRAM_WBSITE.pptx\', \'test\', \'2023-08-24 07:46:28am\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `reportsubmenus` (`report_id`, `report`, `name`, `created_at`) VALUES ((\'Report title\',NULL,\'2023-08-24 07:46:28am\'), \'1692863188BTFEC_PROGRAM_WBSITE.pptx\', \'test\', \'2023-08-24 07:46:28am\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `reportsubmenus` (`report_id`, `report`, `name`, `created_at`) VALUES (:report_id:, :report:, :name:, :created_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(782): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(730): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\Adminstration.php(142): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Adminstration->update_reportmenu()
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Adminstration))
+11 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\public\\index.php')
+ERROR - 2023-08-24 07:48:58 --> mysqli_sql_exception: Operand should contain 1 column(s) in C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `re...', 0)
+#1 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `re...')
+#2 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `re...')
+#3 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `re...', Array, false)
+#4 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Model.php(330): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\BaseModel.php(782): CodeIgniter\Model->doInsert(Array)
+#6 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Model.php(730): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\app\Controllers\Adminstration.php(142): CodeIgniter\Model->insert(Array)
+#8 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(932): App\Controllers\Adminstration->update_reportmenu()
+#9 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Adminstration))
+#10 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\BhutanTrustFund\bhutan-trust-fund\vendor\codeigniter4\framework\system\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+CRITICAL - 2023-08-24 07:48:58 --> Operand should contain 1 column(s)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 295.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `reportsubmenus` (`report_id`, `report`, `name`, `created_at`) VALUES ((\'Report title\',NULL,\'2023-08-24 07:48:58am\'), \'1692863338BTFEC_PROGRAM_WBSITE.pptx\', \'test\', \'2023-08-24 07:48:58am\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `reportsubmenus` (`report_id`, `report`, `name`, `created_at`) VALUES ((\'Report title\',NULL,\'2023-08-24 07:48:58am\'), \'1692863338BTFEC_PROGRAM_WBSITE.pptx\', \'test\', \'2023-08-24 07:48:58am\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `reportsubmenus` (`report_id`, `report`, `name`, `created_at`) VALUES ((\'Report title\',NULL,\'2023-08-24 07:48:58am\'), \'1692863338BTFEC_PROGRAM_WBSITE.pptx\', \'test\', \'2023-08-24 07:48:58am\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `reportsubmenus` (`report_id`, `report`, `name`, `created_at`) VALUES (:report_id:, :report:, :name:, :created_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(782): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(730): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\Adminstration.php(142): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Adminstration->update_reportmenu()
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Adminstration))
+11 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\BhutanTrustFund\\bhutan-trust-fund\\public\\index.php')

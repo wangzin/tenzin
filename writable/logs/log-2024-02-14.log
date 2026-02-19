@@ -1,0 +1,3 @@
+CRITICAL - 2024-02-14 15:49:48 --> Cannot redeclare App\Controllers\Home::songs()
+in APPPATH/Controllers/Home.php on line 177.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
